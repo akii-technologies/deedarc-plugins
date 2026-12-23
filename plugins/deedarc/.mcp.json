@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "deedarc": {
+      "type": "http",
+      "url": "https://mcp.deedarc.com/mcp"
+    }
+  }
+}

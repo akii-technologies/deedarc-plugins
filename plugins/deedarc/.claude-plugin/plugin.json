@@ -1,0 +1,17 @@
+{
+  "name": "deedarc",
+  "displayName": "DeedArc",
+  "version": "0.1.7",
+  "description": "Check UK company bridging estimates, ask questions about selected deal files with page references and review updates. Not financial advice.",
+  "author": {
+    "name": "DeedArc Ltd",
+    "url": "https://deedarc.com"
+  },
+  "homepage": "https://deedarc.com/claude/",
+  "privacyPolicyUrl": "https://deedarc.com/privacy/",
+  "supportUrl": "https://deedarc.com/contact/",
+  "documentationUrl": "https://deedarc.com/docs/operations/",
+  "termsOfServiceUrl": "https://deedarc.com/terms/",
+  "repository": "https://github.com/akii-technologies/deedarc-plugins",
+  "license": "LicenseRef-Proprietary"
+}

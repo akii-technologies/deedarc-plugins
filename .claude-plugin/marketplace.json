@@ -1,0 +1,14 @@
+{
+  "name": "deedarc",
+  "owner": {
+    "name": "DeedArc Ltd"
+  },
+  "description": "Check UK company bridging estimates, ask questions about selected deal files with page references and review updates. Not financial advice.",
+  "plugins": [
+    {
+      "name": "deedarc",
+      "source": "./plugins/deedarc",
+      "description": "Check UK company bridging estimates, ask questions about selected deal files with page references and review updates. Not financial advice."
+    }
+  ]
+}
