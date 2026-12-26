@@ -4,7 +4,7 @@ Check an indicative UK bridging loan estimate for your company, find a figure in
 
 ## Try it in Claude
 
-Add DeedArc and open a new chat. If you already use the [DeedArc connector](https://claude.ai/directory/deedarc-mcp), reuse that connection. Try this question.
+Add DeedArc once and open a new chat. Start with a guest quote. When you need a saved case, sign in on the same connection. If you already use the [DeedArc connector](https://claude.ai/directory/deedarc-mcp), reuse that connection. Try this question.
 
 > My company needs £350,000 for six months to buy a commercial property in England valued at £700,000. We plan to refinance. What else do you need for a quote?
 
@@ -30,8 +30,10 @@ If DeedArc is already available through your Claude account, use it there. Other
 
 The four skills use one remote server at `https://mcp.deedarc.com/mcp`. They run no local scripts and need no access to your project files. Claude sends the details needed for the tool you request to DeedArc. Public estimates, repayment illustrations and contact details need no DeedArc account. Keep names, passwords and other private details out of public requests.
 
-With your permission, Claude can receive case details, filenames, document excerpts, questions and replies. DeedArc saves private Deal Chat questions for up to 90 days. Check your authority to share the information and your Claude privacy settings first. Revoking access stops future requests through that connection. It cannot erase copies already held by Claude.
+With your permission, Claude can receive case details, filenames, document excerpts, questions and replies. DeedArc saves private Deal Chat questions for up to 90 days. Check your authority to share the information and your Claude privacy settings first. Revoking access stops future private requests through that connection. It cannot erase copies already held by Claude.
 
-To change access, open [Connected apps](https://deedarc.com/agents/connections/), disconnect the relevant grant and reconnect with the selections you need. If Claude still says **Connected**, disconnect the entry in Claude as well.
+Private access ends with your current DeedArc login, up to seven days from sign-in. Signing out of DeedArc or losing permission ends it sooner. To stop sharing, open [Connected apps](https://deedarc.com/agents/connections/) and disconnect the relevant grant.
+
+Keep the plugin installed. After access ends, you can still ask for a guest quote, repayment illustration or contact details on the same connection. For private work, ask about your case again and approve a new selection.
 
 [Claude setup](https://deedarc.com/claude/) · [Claude Code setup](https://deedarc.com/claude-code/) · [Tools and permissions](https://deedarc.com/docs/operations/) · [Contact DeedArc](https://deedarc.com/contact/) · [Privacy](https://deedarc.com/privacy/) · [Terms](https://deedarc.com/terms/)
